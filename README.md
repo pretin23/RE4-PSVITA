@@ -13,7 +13,7 @@ As opções começam desligadas e podem ser ativadas separadamente.
 
 ## Instalação
 
-1. Baixe `r4-menu-mod.suprx` pelo link de download deste repositório e copie-o para `ur0:tai/`.
+1. Baixe `r4-menu-mod.suprx` pelo [link da versão 1.0.0](https://github.com/pretin23/RE4-PSVITA/raw/refs/heads/main/downloads/v1.0.0/r4-menu-mod.suprx) e copie-o para `ur0:tai/`.
 2. Faça um backup do `config.txt` ativo do taiHEN. Inclua o bloco abaixo. Se a seção `*BIOHAZ004` já existir, acrescente apenas a linha do plugin.
 
    ```text
